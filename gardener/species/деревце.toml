@@ -1,0 +1,16 @@
+# Деревце — для самых длинных текстов: ствол и крона.
+
+name = "деревце"
+axiom = "F"
+angle = 22.0
+min_iterations = 3
+max_iterations = 4
+step = 11.0
+width_factor = 1.25
+
+[rules]
+F = [
+    "FF[++FL][--FL]F",
+    "FF[+FL][-FL][+FL]",
+    "FF[-FL]F[+FL]",
+]

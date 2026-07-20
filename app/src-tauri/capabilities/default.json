@@ -1,0 +1,7 @@
+{
+  "$schema": "../gen/schemas/desktop-schema.json",
+  "identifier": "default",
+  "description": "Окно сада: только собственные команды и события",
+  "windows": ["main"],
+  "permissions": ["core:default"]
+}

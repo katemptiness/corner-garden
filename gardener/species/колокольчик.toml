@@ -1,0 +1,15 @@
+# Колокольчик — цветущий вид для записок с громким голосом.
+
+name = "колокольчик"
+axiom = "F"
+angle = 26.0
+min_iterations = 2
+max_iterations = 3
+step = 9.0
+
+[rules]
+F = [
+    "FF[+FB][-FL]",
+    "F[-FB]F[+FL]",
+    "FF[+FL][-FB]",
+]

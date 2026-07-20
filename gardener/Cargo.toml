@@ -1,0 +1,16 @@
+[package]
+name = "gardener"
+version = "0.1.0"
+edition = "2021"
+description = "Движок Сада: папка текстов → модель сада → SVG / проза"
+license = "MIT"
+
+[dependencies]
+clap = { version = "4", features = ["derive"] }
+include_dir = "0.7"
+serde = { version = "1", features = ["derive"] }
+sha2 = "0.10"
+toml = "0.8"
+
+[dev-dependencies]
+tempfile = "3"
